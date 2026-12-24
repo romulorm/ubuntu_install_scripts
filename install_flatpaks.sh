@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Script para instalar os aplicativos flatpak do arquivo install_flatpaks.txt
+# Script para instalar os aplicativos flatpak do arquivo install_flatpaks.txt no Ubuntu ou seus derivados.
 # Executar com: ./install_zsh_omz.sh
 
 set -euo pipefail

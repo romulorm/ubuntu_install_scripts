@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 
 # Script para instalar no Ubuntu ou seus derivados o shell zsh, o ohmyzsh, configurar o tema agnoster, instalar os plugins git, ubuntu, auto-suggestions
-# Executar com: ./install_flatpaks.sh
+# Script to install the zsh shell and Oh My Zsh on Ubuntu or its derivatives, configure the agnoster theme, and install the git, ubuntu, and zsh-autosuggestions plugins.
+# Execute with: ./install_flatpaks.sh
 
 set -euo pipefail
 

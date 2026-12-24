@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 
 # Script para instalar os aplicativos .deb do Google Chrome, Visual Studio Code e Docker engine no Ubuntu ou seus derivados.
-# Executar com: ./install_deb_packages.sh
+# Script to install the Google Chrome, Visual Studio Code, and Docker Engine .deb packages on Ubuntu or its derivatives.
+# Execute with: ./install_deb_packages.sh
 
 set -euo pipefail
 
